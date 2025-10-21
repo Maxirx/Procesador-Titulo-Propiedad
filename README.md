@@ -72,10 +72,10 @@ Por defecto, creará una estructura así:
 
 ```
 salidas/
-└── KOMPAS SRL/
-    └── AF997GN–HILUX SR/
-        ├── TIT_AF997GN.pdf
-        ├── TIT_AF997GN.json
+└── EMPRESA SRL/
+    └── AF121GX–HILUX SR/
+        ├── TIT_AF121GX.pdf
+        ├── TIT_AF121GX.json
         ├── _meta.json
         └── resumen_lote.json
 ```
@@ -103,19 +103,19 @@ node procesar_titulos.mjs --in ./mis_pdfs --out ./salidas --debug
 
 ## 🧾 Salida Esperada
 
-### Ejemplo de `TIT_AF997GN.json`
+### Ejemplo de `TIT_AF121GX.json`
 
 ```json
 {
   "documento": { "tipo": "Titulo del Automotor (DNRPA)", "fuente": "PDF" },
-  "dominio": "AF997GN",
+  "dominio": "AF121GX",
   "titular": {
-    "nombre": "KOMPAS SRL",
-    "cuit": "30-71643821-6",
+    "nombre": "EMPRESA SRL",
+    "cuit": "XX-12343123-X",
     "domicilio": {
-      "calle": "Av. Ex Combatientes de Malvinas 3571",
-      "localidad": "SALTA",
-      "provincia": "SALTA"
+      "calle": "Av. Falsa 3571",
+      "localidad": "Ciudad",
+      "provincia": "Ciudad"
     }
   },
   "vehiculo": {
@@ -125,8 +125,8 @@ node procesar_titulos.mjs --in ./mis_pdfs --out ./salidas --debug
     "tipo": "20-PICK-UP",
     "anio_fabricacion": 2023,
     "anio_modelo": 2023,
-    "motor": { "marca": "TOYOTA", "numero": "1GD-G380595" },
-    "chasis": { "marca": "TOYOTA", "numero": "8AJKA3CD9P3110901" },
+    "motor": { "marca": "TOYOTA", "numero": "1GD-G156123" },
+    "chasis": { "marca": "TOYOTA", "numero": "JKASA3CD9P3110123" },
     "uso": "Priv.-Serv. alquil.s/conduct",
     "peso_kg": 2100,
     "carga_kg": 810
@@ -199,10 +199,10 @@ Contribuciones son bienvenidas 🙌
 
 ## 👤 Autor
 
-**Maxirx**  
+**Maximiliano Salas**  
 📍 Salta, Argentina  
 💬 Proyecto personal de automatización documental  
-📧 [Maxirx](https://github.com/maxirx)
+📧 [Maximiliano Salas](https://github.com/maxirx)
 
 ---
 
