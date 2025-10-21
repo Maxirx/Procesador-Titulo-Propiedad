@@ -199,10 +199,10 @@ Contribuciones son bienvenidas 🙌
 
 ## 👤 Autor
 
-**Max**  
+**Maxirx**  
 📍 Salta, Argentina  
 💬 Proyecto personal de automatización documental  
-📧 *(podés añadir tu contacto o enlace a GitHub)*
+📧 [Maxirx](https://github.com/maxirx)
 
 ---
 
