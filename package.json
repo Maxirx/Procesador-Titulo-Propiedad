@@ -1,0 +1,16 @@
+{
+  "name": "procesar-titulos",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Procesador de títulos del automotor (DNRPA) PDF -> JSON",
+  "bin": {
+    "procesar-titulos": "./procesar_titulos.mjs"
+  },
+  "scripts": {
+    "start": "node ./procesar_titulos.mjs --in ./entrada --out ./salidas"
+  },
+  "dependencies": {
+    "fs-extra": "^11.2.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
